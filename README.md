@@ -98,6 +98,5 @@ Over-reliance on AI: Managers may follow AI recommendations without considering 
 | Inventory Assessment\. |:2/5	\.|:4/5\.|:.4.8/5\.|
 | Product Prioritisation\. |:3/5	\.|:3.6/5\.|:4.5/5\.|
 | Overall\. |:3/5	\.|:4/5\.|:5/5\.|<br/>
-#  Prompts <br/>
-| File|	Prompt| Status\|  <br/>
-| :--- |:---|:--- |.  <br/>
+#  Related Prompts <br/>
+Next in chain: [P02](https://github.com/nhatnam550102-code/P02-Sales-Demand-Analysis-Assistant.git) <br/>
